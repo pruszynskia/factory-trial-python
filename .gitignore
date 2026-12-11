@@ -11,3 +11,5 @@
 .factory-blocked.md
 .rescue.json
 .playwright-mcp/
+__pycache__/
+.pytest_cache/
