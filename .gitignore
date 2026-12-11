@@ -1,0 +1,13 @@
+# factory: keep the engine, the profile and the manifest; ignore its working state
+.factory/*
+!.factory/engine/
+!.factory/project/
+!.factory/config/
+!.factory/hooks/
+!.factory/manifest.json
+.review.json
+.review-reply.md
+.pr-body.md
+.factory-blocked.md
+.rescue.json
+.playwright-mcp/
